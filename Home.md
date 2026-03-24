@@ -1,7 +1,10 @@
 Welcome to the ClearFund wiki!
 
 
-**#What is ClearFund?**
+# **What is ClearFund?**
+
+***
+
 
 **Project name:** ClearFund
 
