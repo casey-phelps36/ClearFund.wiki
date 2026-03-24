@@ -3,7 +3,7 @@ Welcome to the ClearFund wiki!
 
 # **What is ClearFund?**
 
-***
+> 
 
 
 **Project name:** ClearFund
