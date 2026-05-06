@@ -1,5 +1,7 @@
 Project name: ClearFund
+
 Purpose: ClearFund aims to provide young adults (ages 18–24) with structured, goal-first financial guidance. The app's core objective is to simplify personal finance by turning financial goals into actionable, easy-to-follow plans — removing the complexity and intimidation of traditional budgeting tools.
+
 Brief description: ClearFund is a mobile personal finance app that helps college students, recent graduates, and first-time budgeters set realistic financial goals and receive personalized plans to achieve them. Unlike expense-first competitors like Mint, ClearFund leads with the user's goals and builds a step-by-step savings and budgeting plan around them, powered by AI-driven insights and a clean, simple dashboard.
 
 Main features:
