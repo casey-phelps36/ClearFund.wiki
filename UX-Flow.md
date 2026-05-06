@@ -10,8 +10,7 @@ Wireframes: Visual sketches of each app screen.
 
 App Screen Flow: Flowchart showing the sequence of user interactions and transitions between screens.
 
-<img width="1598" height="751" alt="image" src="https://github.com/user-attachments/assets/33247f34-b498-4772-8eed-c04833902904" />
-<img width="1347" height="710" alt="image" src="https://github.com/user-attachments/assets/f1d85757-eb37-4320-88ec-5cf5a69c4696" />
-
+<img width="1791" height="645" alt="image" src="https://github.com/user-attachments/assets/ca413e1b-48bd-48c2-bef3-5ef0fa35b811" />
+<img width="1800" height="741" alt="image" src="https://github.com/user-attachments/assets/a2cacace-400a-4c6f-9e03-ba4089df4364" />
 
 
